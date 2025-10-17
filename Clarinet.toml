@@ -5,8 +5,11 @@ authors = []
 telemetry = false
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.parametric-coverage-calculator]
+path = "contracts/parametric-coverage-calculator.clar"
+
+[contracts.crop-monitoring-system]
+path = "contracts/crop-monitoring-system.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
